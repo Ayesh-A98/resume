@@ -37,7 +37,7 @@ export default function Footer() {
   };
 
   return (
-    <footer className="w-full bg-[#FDC700] text-white relative overflow-hidden">
+    <footer className="w-full bg-black text-white relative overflow-hidden">
       {/* subtle dot-grid texture, dev-desk feel */}
       <div
         className="absolute inset-0 opacity-[0.07] pointer-events-none"

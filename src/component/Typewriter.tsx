@@ -58,7 +58,7 @@ export function TypewriterQuoteBlock({ isPushed }: { isPushed: boolean }) {
             <motion.span
               animate={{ opacity: [1, 0, 1] }}
               transition={{ duration: 0.8, repeat: Infinity }}
-              className="inline-block w-2 h-4 bg-[#FFC309] ml-1 align-middle"
+              className="inline-block w-2 h-4 bg-black ml-1 align-middle"
             />
           )}
           "

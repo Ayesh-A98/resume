@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+<link rel="stylesheet" href="style.css"></link>
 
 interface NavLink {
   label: string;
@@ -63,7 +64,7 @@ export default function Navbar() {
         scrolled ? "pt-2" : "pt-4"
       }`}
     >
-      <div className="w-full max-w-5xl bg-[#FFC309] rounded-2xl overflow-hidden shadow-lg">
+      <div className="w-full max-w-5xl bg-black rounded-2xl overflow-hidden shadow-lg">
         <div className="flex items-center justify-between px-6 py-4">
           <div className="flex items-center gap-1.5">
             {renderPixelA("a1")}
@@ -102,12 +103,12 @@ export default function Navbar() {
             isOpen ? "max-h-[600px]" : "max-h-0"
           }`}
         >
-          <div className="border-t border-[#f6ceb4]">
+          <div className="border-t border-[#FFFFFF]">
             {navLinks.map((link) => (
               <button
                 key={link.id}
                 onClick={() => scrollToSection(link.id)}
-                className="w-full flex items-center justify-between px-6 py-5 text-white text-xl border-b border-[#f6ceb4] hover:bg-[#f6ceb4] transition-colors text-left"
+                className="w-full flex items-center justify-between px-6 py-5 text-white text-xl border-b border-[#FFFFFF] hover:bg-[#FFFFFF] transition-colors text-left"
               >
                 {link.label}
               </button>
@@ -119,7 +120,7 @@ export default function Navbar() {
               href="https://github.com/Ayesh-A98"
               target="_blank"
               rel="noreferrer"
-              className="block w-full py-4 border border-[#f6ceb4] rounded-lg text-white text-sm font-mono tracking-wider hover:bg-[#f6ceb4] transition-colors text-center"
+              className="block w-full py-4 border border-[#FFFFFF] rounded-lg text-white text-sm font-mono tracking-wider hover:bg-[#FFFFFF] transition-colors text-center"
             >
               Github
             </a>
@@ -129,7 +130,7 @@ export default function Navbar() {
                 href="https://wa.me/"
                 target="_blank"
                 rel="noreferrer"
-                className="flex-1 py-4 bg-[#f6ceb4] rounded-lg text-black text-sm font-mono tracking-wider hover:bg-white transition-colors text-center"
+                className="flex-1 py-4 bg-[#FFFFFF] rounded-lg text-black text-sm font-mono tracking-wider hover:bg-white transition-colors text-center"
               >
                 Whatsapp
               </a>
@@ -137,7 +138,7 @@ export default function Navbar() {
                 href="https://linkedin.com/in/"
                 target="_blank"
                 rel="noreferrer"
-                className="flex-1 py-4 bg-[#f6ceb4] rounded-lg text-black text-sm font-mono tracking-wider hover:bg-white transition-colors text-center"
+                className="flex-1 py-4 bg-[#FFFFFF] rounded-lg text-black text-sm font-mono tracking-wider hover:bg-white transition-colors text-center"
               >
                 Linkedin
               </a>

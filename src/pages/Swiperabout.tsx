@@ -172,7 +172,7 @@ export const CurvedGalleryPage: React.FC = () => {
 
                     {/* Pop-up Overlay on Hover */}
                     <div className="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-all duration-300 flex flex-col items-center justify-center gap-3 p-4">
-                      <div className="transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300 flex items-center gap-2 bg-[#FFC309] text-black text-sm font-black uppercase px-5 py-2.5 rounded-full border-2 border-black shadow-[3px_3px_0px_0px_rgba(0,0,0,1)] hover:bg-[#FF4E02] hover:text-white">
+                      <div className="transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300 flex items-center gap-2 bg-[#FFFFFF] text-black text-sm font-black uppercase px-5 py-2.5 rounded-full border-2 border-black shadow-[3px_3px_0px_0px_rgba(0,0,0,1)] hover:bg-[#FF4E02] hover:text-white">
                         <span>View Project</span>
                         <ExternalLink size={16} />
                       </div>
@@ -197,14 +197,14 @@ export const CurvedGalleryPage: React.FC = () => {
         <button
           onClick={() => swiperRef.current?.slidePrev()}
           aria-label="Previous slide"
-          className="w-12 h-12 flex items-center justify-center rounded-full border-2 border-black bg-white text-black shadow-[3px_3px_0px_0px_rgba(0,0,0,1)] hover:bg-[#FFC309] transition-all active:scale-95"
+          className="w-12 h-12 flex items-center justify-center rounded-full border-2 border-black bg-white text-black shadow-[3px_3px_0px_0px_rgba(0,0,0,1)] hover:bg-[#FFFFFF] transition-all active:scale-95"
         >
           <ArrowLeft size={18} />
         </button>
         <button
           onClick={() => swiperRef.current?.slideNext()}
           aria-label="Next slide"
-          className="w-12 h-12 flex items-center justify-center rounded-full border-2 border-black bg-white text-black shadow-[3px_3px_0px_0px_rgba(0,0,0,1)] hover:bg-[#FFC309] transition-all active:scale-95"
+          className="w-12 h-12 flex items-center justify-center rounded-full border-2 border-black bg-white text-black shadow-[3px_3px_0px_0px_rgba(0,0,0,1)] hover:bg-[#FFFFFF] transition-all active:scale-95"
         >
           <ArrowRight size={18} />
         </button>

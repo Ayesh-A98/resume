@@ -66,10 +66,10 @@ export function IntroBlocks({ onDone }: { onDone: () => void }) {
 
       // 50/50 horizontal split gradient (left red-600 / right zinc-950)
       const gradient = ctx!.createLinearGradient(0, 0, w, 0);
-      gradient.addColorStop(0, "#FFC309");
-      gradient.addColorStop(0.5, "#FFC309");
-      gradient.addColorStop(0.5, "#FF9400");
-      gradient.addColorStop(1, "#FF9400");
+      gradient.addColorStop(0, "#AAAAAA");
+      gradient.addColorStop(0.5, "#898989");
+      gradient.addColorStop(0.5, "#3C3C3C");
+      gradient.addColorStop(1, "#090909");
       ctx!.fillStyle = gradient;
       ctx!.fillRect(0, 0, w, h);
 
@@ -80,7 +80,7 @@ export function IntroBlocks({ onDone }: { onDone: () => void }) {
 
       for (let i = 0; i < blocks.length && i < revealCount; i++) {
         const b = blocks[i];
-        ctx!.fillStyle = "#ffffff";
+        ctx!.fillStyle = "black";
         ctx!.fillRect(
           offsetX + b.col * blockSize,
           offsetY + b.row * blockSize,

@@ -68,7 +68,7 @@ export const AboutPage: React.FC = () => {
       <motion.div
         animate={{ scale: [1, 1.2, 1], x: [0, 30, 0] }}
         transition={{ duration: 8, repeat: Infinity, ease: 'easeInOut' }}
-        className="absolute top-1/4 left-10 w-80 h-80 bg-[#FFC309]/30 rounded-full blur-3xl pointer-events-none"
+        className="absolute top-1/4 left-10 w-80 h-80 bg-[#FFFFFF]/30 rounded-full blur-3xl pointer-events-none"
       />
       <motion.div
         animate={{ scale: [1, 1.3, 1], y: [0, -40, 0] }}
@@ -98,7 +98,7 @@ export const AboutPage: React.FC = () => {
         {/* Hero Section */}
         <section className="flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
           <div>
-            <span className="inline-block bg-[#FFC309] text-black font-mono font-bold text-xs uppercase px-3 py-1 rounded-md border-2 border-black shadow-[2px_2px_0px_0px_rgba(0,0,0,1)] mb-4">
+            <span className="inline-block bg-[#FFFFFF] text-black font-mono font-bold text-xs uppercase px-3 py-1 rounded-md border-2 border-black shadow-[2px_2px_0px_0px_rgba(0,0,0,1)] mb-4">
                Front-End Developer
             </span>
             <h1 className="text-4xl sm:text-6xl font-black tracking-tight leading-none text-black">
@@ -112,7 +112,7 @@ export const AboutPage: React.FC = () => {
             rel="noopener noreferrer"
             whileHover={{ scale: 1.1 }}
             whileTap={{ scale: 0.9 }}
-            className="relative flex-shrink-0 w-32 h-32 rounded-full bg-[#FFC309] border-4 border-black shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] flex flex-col items-center justify-center cursor-pointer group overflow-hidden"
+            className="relative flex-shrink-0 w-32 h-32 rounded-full bg-[#FFFFFF] border-4 border-black shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] flex flex-col items-center justify-center cursor-pointer group overflow-hidden"
           >
             <motion.div
               animate={{ rotate: 360 }}
@@ -158,7 +158,7 @@ export const AboutPage: React.FC = () => {
               viewport={{ once: true }}
               transition={{ delay: 0.1 }}
               whileHover={{ y: -6 }}
-              className="bg-[#FFC309]/20 p-6 rounded-2xl border-4 border-black shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] flex flex-col justify-between"
+              className="bg-[#FFFFFF]/20 p-6 rounded-2xl border-4 border-black shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] flex flex-col justify-between"
             >
               <span className="text-3xl mb-4">🏆</span>
               <div>
@@ -179,7 +179,7 @@ export const AboutPage: React.FC = () => {
             >
               <span className="text-3xl mb-4">💡</span>
               <div>
-                <h3 className="font-black text-lg mb-2 text-[#FFC309]">Design Meets Logic</h3>
+                <h3 className="font-black text-lg mb-2 text-[#FFFFFF]">Design Meets Logic</h3>
                 <p className="text-sm text-zinc-300 leading-relaxed font-mono">
                   Completed a 2-month internship building live project components with React, Next.js, and Framer Motion.
                 </p>

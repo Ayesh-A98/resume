@@ -30,7 +30,7 @@ const DotCluster: React.FC<{ corner: 'top-left' | 'top-right' | 'bottom-left' | 
             ease: 'easeInOut',
             delay: dot.delay,
           }}
-          className={`absolute ${dot.size} rounded-full bg-[#FFC309] shadow-md`}
+          className={`absolute ${dot.size} rounded-full bg-black shadow-md`}
           style={{
             left: corner.includes('left') ? dot.x : undefined,
             right: corner.includes('right') ? dot.x : undefined,
@@ -114,7 +114,7 @@ export const IntroPage: React.FC = () => {
       </div>
 
       {/* Funky Floating Stickers/Badges */}
-      <FloatingBadge text="⚡ UI/UX Master" delay={3} className="top-24 left-[10%] bg-[#FFC309] text-black" />
+      <FloatingBadge text="⚡ UI/UX Master" delay={3} className="top-24 left-[10%] bg-[#FFFFFF] text-black" />
       <FloatingBadge text="🎨 Creative Dev" delay={3.2} className="bottom-28 left-[8%] bg-[#FF4E02] text-white" />
       <FloatingBadge text="✨ Problem Solver" delay={3.4} className="top-28 right-[12%] bg-[#FF9400] text-black" />
       <FloatingBadge text="🚀 React & Motion" delay={3.6} className="bottom-24 right-[10%] bg-black text-white border-white" />
@@ -132,13 +132,13 @@ export const IntroPage: React.FC = () => {
               initial={{ scale: 0 }}
               animate={{ scale: [0, 1.2, 25] }}
               transition={{ duration: 2.2, ease: [0.76, 0, 0.24, 1] }}
-              className="absolute w-40 h-40 rounded-full bg-[#FFC309] z-10"
+              className="absolute w-40 h-40 rounded-full bg-[#898989] z-10"
             />
             <motion.div
               initial={{ scale: 0 }}
               animate={{ scale: [0, 1.2, 25] }}
               transition={{ duration: 2.2, delay: 0.25, ease: [0.76, 0, 0.24, 1] }}
-              className="absolute w-40 h-40 rounded-full bg-[#FF9400] z-20"
+              className="absolute w-40 h-40 rounded-full bg-black z-20"
             />
             <motion.div
               initial={{ scale: 0 }}
@@ -202,7 +202,7 @@ export const IntroPage: React.FC = () => {
                   initial={{ opacity: 1, height: 'auto' }}
                   exit={{ opacity: 0, height: 0, marginBottom: 0 }}
                   transition={{ duration: 0.3 }}
-                  className="text-lg sm:text-2xl font-medium text-zinc-800 bg-[#FFC309]/30 px-3 py-1 rounded-md border-l-4 border-[#FF4E02]"
+                  className="text-lg sm:text-2xl font-medium text-zinc-800 bg-[#FFFFFF]/30 px-3 py-1 rounded-md border-l-4 border-[#FF4E02]"
                 >
                   A creative UI/UX Designer & Frontend Developer.
                 </motion.p>
