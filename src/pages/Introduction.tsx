@@ -4,10 +4,17 @@ import { TypewriterQuoteBlock } from '../component/Typewriter';
 
 const cornerDots = [
   { x: 0, y: 0, size: 'w-3 h-3', delay: 0 },
-  { x: 20, y: 15, size: 'w-2 h-2', delay: 0.15 },
-  { x: 10, y: 30, size: 'w-4 h-4', delay: 0.3 },
-  { x: 35, y: 5, size: 'w-2.5 h-2.5', delay: 0.45 },
-  { x: 25, y: 40, size: 'w-3 h-3', delay: 0.6 },
+  { x: 25, y: 15, size: 'w-2 h-2', delay: 0.15 },
+  { x: 10, y: 35, size: 'w-4 h-4', delay: 0.3 },
+  { x: 40, y: 45, size: 'w-2 h-2', delay: 0.45 },
+  { x: 5, y: 70, size: 'w-3 h-3', delay: 0.6 },
+  { x: 30, y: 90, size: 'w-2 h-2', delay: 0.75 },
+  { x: 15, y: 115, size: 'w-4 h-4', delay: 0.9 },
+  { x: 45, y: 135, size: 'w-2 h-2', delay: 1.05 },
+  { x: 5, y: 160, size: 'w-3 h-3', delay: 1.2 },
+  { x: 30, y: 185, size: 'w-2 h-2', delay: 1.35 },
+  { x: 15, y: 210, size: 'w-3 h-3', delay: 1.5 },
+  { x: 40, y: 235, size: 'w-2 h-2', delay: 1.65 },
 ];
 
 const DotCluster: React.FC<{ corner: 'top-left' | 'top-right' | 'bottom-left' | 'bottom-right' }> = ({ corner }) => {
@@ -114,10 +121,10 @@ export const IntroPage: React.FC = () => {
       </div>
 
       {/* Funky Floating Stickers/Badges */}
-      <FloatingBadge text="⚡ UI/UX Master" delay={3} className="top-24 left-[10%] bg-[#FFFFFF] text-black" />
+      {/* <FloatingBadge text="⚡ UI/UX Master" delay={3} className="top-24 left-[10%] bg-[#FFFFFF] text-black" />
       <FloatingBadge text="🎨 Creative Dev" delay={3.2} className="bottom-28 left-[8%] bg-[#FF4E02] text-white" />
       <FloatingBadge text="✨ Problem Solver" delay={3.4} className="top-28 right-[12%] bg-[#FF9400] text-black" />
-      <FloatingBadge text="🚀 React & Motion" delay={3.6} className="bottom-24 right-[10%] bg-black text-white border-white" />
+      <FloatingBadge text="🚀 React & Motion" delay={3.6} className="bottom-24 right-[10%] bg-black text-white border-white" /> */}
 
       <DotCluster corner="top-left" />
       <DotCluster corner="top-right" />
@@ -157,18 +164,33 @@ export const IntroPage: React.FC = () => {
             {/* IMAGE CARD WITH POP-OUT SHADOW */}
             <AnimatePresence>
               {isPushed && (
-                <motion.div
-                  initial={{ x: '-100vw', opacity: 0, rotate: 10 }}
-                  animate={{ x: 0, opacity: 1, rotate: -2 }}
-                  transition={{ duration: 0.7, ease: [0.175, 0.885, 0.32, 1.275] }}
-                  className="w-[300px] h-[300px] sm:w-99 sm:h-98 bg-black rounded-2xl p-3 shadow-[8px_8px_0px_0px_rgba(255,195,9,1)] border-4 border-black overflow-hidden flex-shrink-0"
-                >
-                  <img
-                    src="/Portfolio Design.jpg"
-                    alt="Profile/Work Preview"
-                    className="w-full h-full object-cover rounded-xl border-2 border-white/20"
-                  />
-                </motion.div>
+           
+<motion.div
+  initial={{ x: '-100vw', opacity: 0, rotate: 10 }}
+  animate={{ x: 0, opacity: 1, rotate: -2 }}
+  transition={{
+    duration: 0.7,
+    ease: [0.175, 0.885, 0.32, 1.275],
+  }}
+  className="
+    relative flex-shrink-0
+    w-[270px] h-[290px]
+    sm:w-[340px] sm:h-[350px]
+    bg-[#080808]
+    border-[4px] border-black
+    rounded-[30px]
+    p-[9px]
+    shadow-[12px_12px_0px_0px_#FFC309]
+    overflow-hidden
+  "
+>
+ <img
+  src="/profoile.png.png"
+  alt="Ayesha Ali"
+  className="absolute inset-0 w-full h-full object-cover object-top select-none"
+/>
+</motion.div>
+
               )}
             </AnimatePresence>
 

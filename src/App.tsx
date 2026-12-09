@@ -4,6 +4,7 @@ import PageIntroReveal from "./component/loader";
 import IntroPage from "./pages/Introduction";
 import About from "./pages/Aboutpage"
 import Swiperabout from "./pages/Swiperabout"
+import Logic from "./pages/Logic"
 import Contact from "./pages/Contact"
 import Footer from "./pages/Footer"
  // adjust path if introduction.tsx is in pages/ or component/
@@ -27,6 +28,7 @@ function App() {
             <IntroPage />
            <About/>
             <Swiperabout/>
+            <Logic/>
             <Contact/>
             <Footer/>
           </main>
