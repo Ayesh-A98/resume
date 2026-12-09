@@ -51,27 +51,7 @@ const DotCluster: React.FC<{ corner: 'top-left' | 'top-right' | 'bottom-left' | 
 };
 
 // Funky floating badge stickers
-const FloatingBadge = ({ text, delay, className }: { text: string; delay: number; className: string }) => (
-  <motion.div
-    initial={{ scale: 0, opacity: 0 }}
-    animate={{ 
-      scale: 1, 
-      opacity: 1,
-      y: [0, -12, 0],
-      rotate: [-3, 3, -3]
-    }}
-    transition={{
-      scale: { delay, duration: 0.4 },
-      opacity: { delay, duration: 0.4 },
-      y: { duration: 3.5, repeat: Infinity, ease: 'easeInOut', delay },
-      rotate: { duration: 4, repeat: Infinity, ease: 'easeInOut', delay }
-    }}
-    whileHover={{ scale: 1.15, rotate: 0 }}
-    className={`absolute z-30 px-3.5 py-1.5 rounded-full border-2 border-black font-black text-xs sm:text-sm shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] cursor-pointer select-none ${className}`}
-  >
-    {text}
-  </motion.div>
-);
+
 
 export const IntroPage: React.FC = () => {
   const [animationStep, setAnimationStep] = useState<'circles' | 'intro' | 'pushed'>('circles');
