@@ -165,7 +165,7 @@ export const IntroPage: React.FC = () => {
   "
 >
  <img
-  src="/profoile.png.png"
+  src="/profoile.png.webp"
   alt="Ayesha Ali"
   className="absolute inset-0 w-full h-full object-cover object-top select-none"
 />
