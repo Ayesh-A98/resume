@@ -151,7 +151,7 @@ export const IntroPage: React.FC = () => {
               initial={{ scale: 0 }}
               animate={{ scale: [0, 1.2, 25] }}
               transition={{ duration: 2.2, delay: 0.5, ease: [0.76, 0, 0.24, 1] }}
-              className="absolute w-40 h-40 bg-[#FF4E02] rounded-full z-0"
+              className="absolute w-40 h-40 bg-[#ffc309] rounded-full z-0"
             />
           </div>
         )}
@@ -213,7 +213,7 @@ export const IntroPage: React.FC = () => {
                     className="overflow-hidden"
                   >
                     <h1 className="text-5xl sm:text-7xl font-black text-zinc-900 tracking-tight leading-none mb-4">
-                      I'm <span className="underline decoration-[#FF4E02] decoration-wavy decoration-4">Ayesha ALI</span>
+                      I'm <span className="underline decoration-[#ffc309] decoration-wavy decoration-4">Ayesha ALI</span>
                     </h1>
                   </motion.div>
                 )}
@@ -224,7 +224,7 @@ export const IntroPage: React.FC = () => {
                   initial={{ opacity: 1, height: 'auto' }}
                   exit={{ opacity: 0, height: 0, marginBottom: 0 }}
                   transition={{ duration: 0.3 }}
-                  className="text-lg sm:text-2xl font-medium text-zinc-800 bg-[#FFFFFF]/30 px-3 py-1 rounded-md border-l-4 border-[#FF4E02]"
+                  className="text-lg sm:text-2xl font-medium text-zinc-800 bg-[#FFFFFF]/30 px-3 py-1 rounded-md border-l-4 border-[#ffc309]"
                 >
                   A creative UI/UX Designer & Frontend Developer.
                 </motion.p>
